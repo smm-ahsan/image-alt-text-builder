@@ -1,0 +1,16 @@
+Example: alt text for a Malta restaurant photo
+
+Command:
+python3 image_alt_text_builder.py --subject "grilled sea bass with lemon" --context "served on a terrace in Valletta" --keyword "seafood restaurant Malta" --brand "Harbour Kitchen"
+
+Output:
+Image alt text variants:
+1. Grilled sea bass with lemon, served on a terrace in Valletta - seafood restaurant Malta at Harbour Kitchen
+   Length: 106 characters | Score: 100/100
+   Warnings: none
+2. Grilled sea bass with lemon at Harbour Kitchen, served on a terrace in Valletta - seafood restaurant Malta
+   Length: 106 characters | Score: 100/100
+   Warnings: none
+3. Seafood restaurant Malta, grilled sea bass with lemon, served on a terrace in Valletta at Harbour Kitchen
+   Length: 105 characters | Score: 100/100
+   Warnings: none
